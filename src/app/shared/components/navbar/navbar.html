@@ -1,0 +1,22 @@
+<header class="navbar">
+  <nav class="nav-container">
+
+    <a href="#" class="brand">
+      swapnil<span>.</span>
+    </a>
+
+    <div class="nav-links">
+      @for (link of navLinks; track link.label) {
+        <a [href]="link.href">
+          {{ link.label }}
+        </a>
+      }
+    </div>
+
+    <a href="#contact" class="nav-cta">
+      Let's Talk
+      <span>↗</span>
+    </a>
+
+  </nav>
+</header>

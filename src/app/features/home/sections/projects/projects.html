@@ -1,0 +1,140 @@
+<section class="projects-section" id="projects">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div>
+        <span class="section-label">04 / SELECTED WORK</span>
+
+        <h2>
+          Ideas turned into<br />
+          <span>working software.</span>
+        </h2>
+      </div>
+
+      <p>
+        A selection of applications and engineering
+        projects where I explore technologies,
+        solve problems, and bring ideas to life.
+      </p>
+
+    </div>
+
+    <div class="projects-grid">
+
+      @for (project of projects; track project.number) {
+
+        <article class="project-card">
+
+          <div class="project-visual"
+               [class.skillrush-visual]="project.number === '01'"
+               [class.twitter-visual]="project.number === '02'">
+
+            <div class="visual-top">
+              <span>PROJECT_{{ project.number }}</span>
+              <span class="project-status">{{ project.status }}</span>
+            </div>
+
+            @if (project.number === '01') {
+              <div class="project-art skillrush-art">
+                <div class="art-window">
+                  <div class="art-line long"></div>
+                  <div class="art-line medium"></div>
+                  <div class="art-blocks">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                </div>
+                <div class="art-symbol">SR</div>
+              </div>
+            } @else {
+              <div class="project-art twitter-art">
+                <div class="social-window">
+                  <div class="social-avatar"></div>
+                  <div class="social-lines">
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="social-post"></div>
+                  <div class="social-actions">
+                    <span>♡</span>
+                    <span>↗</span>
+                    <span>⌑</span>
+                  </div>
+                </div>
+                <div class="art-symbol">T</div>
+              </div>
+            }
+
+          </div>
+
+          <div class="project-content">
+
+            <span class="project-category">
+              {{ project.category }}
+            </span>
+
+            <h3>{{ project.title }}</h3>
+
+            <p class="project-description">
+              {{ project.description }}
+            </p>
+
+            <div class="project-highlights">
+
+              @for (highlight of project.highlights; track highlight) {
+                <div class="highlight">
+                  <span>↗</span>
+                  {{ highlight }}
+                </div>
+              }
+
+            </div>
+
+            <div class="project-technologies">
+
+              @for (technology of project.technologies; track technology) {
+                <span>{{ technology }}</span>
+              }
+
+            </div>
+
+            <!-- <a href="#contact" class="project-link">
+              Discuss this project <span>↗</span>
+            </a> -->
+
+            <div class="project-actions">
+
+              <a href="#contact" class="project-link">
+                Discuss this project <span>↗</span>
+              </a>
+
+              <a
+                [href]="project.githubUrl"
+                class="github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub <span>↗</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <div class="projects-footer">
+      <span>MORE IDEAS. MORE BUILDS. MORE TO COME.</span>
+      <span>02 FEATURED PROJECTS</span>
+    </div>
+
+  </div>
+
+</section>

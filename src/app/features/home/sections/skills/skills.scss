@@ -1,0 +1,148 @@
+:host {
+  display: block;
+}
+
+.skills-section {
+  padding: 120px 0;
+  background: #0c0c0f;
+  border-top: 1px solid var(--border);
+}
+
+.section-heading {
+  margin-bottom: 65px;
+
+  .section-label {
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 22px 0;
+
+    span {
+      color: var(--muted);
+    }
+  }
+
+  > p {
+    max-width: 490px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+  }
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.skill-card {
+  min-height: 245px;
+  padding: 26px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: rgba(167, 139, 250, 0.35);
+    background: var(--surface-hover);
+  }
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-number {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.card-symbol {
+  color: #71717a;
+  font-size: 18px;
+}
+
+.skill-card h3 {
+  font-size: 17px;
+  margin: 25px 0 8px;
+}
+
+.category-description {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 22px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  padding: 8px 11px;
+
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+
+  color: #d4d4d8;
+  font-size: 10px;
+}
+
+.skills-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 55px;
+
+  color: var(--muted);
+  font-size: 12px;
+
+  span {
+    color: var(--accent);
+  }
+}
+
+@media (max-width: 950px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 85px 0;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    min-height: auto;
+  }
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+}

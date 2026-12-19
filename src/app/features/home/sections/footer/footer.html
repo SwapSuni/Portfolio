@@ -1,0 +1,36 @@
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="logo">swapnil<span>.</span></a>
+        <p>
+          Building thoughtful software solutions, one problem at a time.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-label">EXPLORE</span>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-label">CONNECT</span>
+        <a [href]="linkedIn" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+        <a [href]="'mailto:' + email">Email ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{ currentYear }} Swapnil Sinha. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+
+  </div>
+</footer>

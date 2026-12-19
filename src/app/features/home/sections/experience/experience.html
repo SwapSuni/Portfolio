@@ -1,0 +1,78 @@
+<section class="experience-section" id="experience">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">02 / EXPERIENCE</span>
+
+      <h2>
+        Where I've<br />
+        <span>made an impact.</span>
+      </h2>
+
+      <p>
+        My professional journey, engineering contributions,
+        and the experience shaping my technical growth.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-marker">
+        <span></span>
+      </div>
+
+      <div class="experience-card">
+
+        <div class="experience-top">
+
+          <div>
+            <span class="role-type">FULL-TIME · IT SERVICES</span>
+
+            <h3>Software Engineer</h3>
+
+            <h4>Tata Consultancy Services</h4>
+          </div>
+
+          <div class="experience-date">
+            2025 — PRESENT
+          </div>
+
+        </div>
+
+        <p class="experience-summary">
+          Working on enterprise application modernization,
+          software migration, automation, and framework
+          integration in a client-facing engineering environment.
+        </p>
+
+        <div class="responsibilities">
+
+          @for (item of responsibilities; track item.title) {
+            <div class="responsibility">
+
+              <span class="bullet">↗</span>
+
+              <div>
+                <h5>{{ item.title }}</h5>
+                <p>{{ item.description }}</p>
+              </div>
+
+            </div>
+          }
+
+        </div>
+
+        <div class="technology-list">
+          @for (technology of technologies; track technology) {
+            <span>{{ technology }}</span>
+          }
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
